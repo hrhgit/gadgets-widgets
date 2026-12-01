@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gadgets 智能体桥接",
+    "description": "向 Gadgets 智能体小组件实时上报会话状态、已读状态并支持直达指定会话。"
+  }
+}

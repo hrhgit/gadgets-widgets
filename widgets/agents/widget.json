@@ -1,0 +1,17 @@
+{
+  "title": "智能体",
+  "size": [320, 280],
+  "mode": "fluid",
+  "background": "solid",
+  "level": "floating",
+  "radius": 16,
+  "minSize": [200, 46],
+  "maxSize": [560, 720],
+  "exec": {
+    "collect": ["python3", "-B", "collect.py"],
+    "focus": ["python3", "-B", "action.py", "focus"],
+    "open_dir": ["python3", "-B", "action.py", "open_dir"],
+    "open_log": ["python3", "-B", "action.py", "open_log"],
+    "hook": ["python3", "-B", "action.py", "hook"]
+  }
+}

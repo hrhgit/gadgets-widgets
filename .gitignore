@@ -1,0 +1,5 @@
+state/
+.DS_Store
+.papertrail/
+__pycache__/
+*.pyc

@@ -1,0 +1,43 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>智能体</title>
+<link rel="stylesheet" href="style.css">
+
+<div class="shell">
+  <header class="dock-bar">
+    <nav id="pills" class="dock-agents" aria-label="智能体筛选"></nav>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <div class="dock-actions">
+      <button id="toggle-settings" class="win-toggle" type="button" title="设置" aria-label="设置" aria-pressed="false"></button>
+      <button id="toggle-mini" class="win-toggle" type="button" title="收起为精简条" aria-label="收起为精简条"></button>
+    </div>
+  </header>
+
+  <main id="workspace" class="workspace">
+    <div id="list-scroll" class="list-scroll">
+      <div id="filter-bar" class="filter-bar" hidden>
+        <span id="filter-label" class="filter-label"></span>
+        <div class="filter-actions">
+          <button id="clear-done" class="inline-btn" type="button" hidden>清空完成</button>
+          <button id="filter-reset" class="inline-btn" type="button" hidden>显示全部</button>
+        </div>
+      </div>
+
+      <ul id="active-list" class="active-list"></ul>
+
+      <div id="empty-state" class="empty-state" hidden></div>
+
+      <section id="idle-section" class="idle-section" hidden>
+        <button id="idle-toggle" class="idle-toggle" type="button" aria-expanded="false">
+          <span id="idle-label">空闲 · 0</span>
+          <span class="chev" aria-hidden="true">▸</span>
+        </button>
+        <ul id="idle-list" class="done-list idle-list" hidden></ul>
+      </section>
+    </div>
+
+    <section id="settings-view" class="settings-view" aria-label="设置" hidden></section>
+  </main>
+</div>
+
+<script src="app.js"></script>
